@@ -1,0 +1,42 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-input: var(--border);
+  --color-ring: var(--primary);
+  --font-sans: var(--font-geist);
+  --font-serif: var(--font-lora);
+  --radius: 0.5rem;
+}
+:root {
+  --background: #f7f8f5;
+  --foreground: #202d2b;
+  --primary: #244b43;
+  --primary-foreground: #ffffff;
+  --muted: #eef1eb;
+  --muted-foreground: #65736e;
+  --border: #dfe5dc;
+  --card: #ffffff;
+  --card-foreground: #202d2b;
+  --accent: #d8e6da;
+  --accent-foreground: #244b43;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { background: var(--background); color: var(--foreground); }
+button, input, select { font: inherit; }
+button, a, select { -webkit-tap-highlight-color: transparent; }
+button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible { outline: 3px solid #789f8b; outline-offset: 3px; }
+::selection { background: var(--accent); color: var(--foreground); }
