@@ -7,7 +7,7 @@ const lora = Lora({ subsets: ['latin'], variable: '--font-lora' })
 
 export const metadata: Metadata = {
   title: 'Gutenberg Archive — Uma biblioteca para todos',
-  description: 'Explore os arquivos ZIM do Project Gutenberg por idioma e baixe coleções para leitura offline.',
+  description: 'Leia livros do Project Gutenberg online ou explore arquivos ZIM para leitura offline.',
 }
 export const viewport: Viewport = { themeColor: '#172e2c' }
 
